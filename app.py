@@ -4,9 +4,7 @@ from routes import register_routes
 from flask_jwt_extended import JWTManager
 import config
 
-import utils.transport
-import utils.session
-app = Flask(__name__) 
+app = Flask(__name__)
 api = Api(app)
 jwt = JWTManager(app)
 
